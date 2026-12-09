@@ -2,6 +2,8 @@
 
 Plain-language notes for people running a small WordPress site or lightweight web app who want to compare hosting by what it costs over time and how easily they can recover, not by the headline monthly price.
 
+_Links and stated figures last checked on 2026-12-09._
+
 These notes come from the guides at [Wangdada Labs](https://hosting.wangdada8208.xyz/). Each link below goes to the full guide.
 
 ## Decision guides
